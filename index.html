@@ -1,0 +1,1012 @@
+<!DOCTYPE html>
+
+<html class="scheme_original" lang="en-US">
+<head>
+<title>Clouds Day Spa</title>
+<meta content="width=device-width, initial-scale=1, maximum-scale=1" name="viewport"/>
+<meta content="text/html; charset=utf-8" http-equiv="Content-Type"/>
+<link href="css/admin_icon.min.css" media="all" rel="stylesheet" type="text/css"/>
+<link href="https://fonts.googleapis.com/css?family=Droid+Serif:400,400i,700,700i|Montserrat:400,700|Mr+De+Haviland|Open+Sans:300,400,600,700,800|Raleway:100,200,300,300i,400,400i,500,600,700,700i,800,900&amp;subset=cyrillic,cyrillic-ext,greek,greek-ext,latin-ext,vietnamese" media="all" rel="stylesheet" type="text/css"/>
+<link href="http://maxcdn.bootstrapcdn.com/font-awesome/4.3.0/css/font-awesome.min.css?ver=4.3.0" media="all" rel="stylesheet" type="text/css"/>
+<link href="js/vendor/essgrid/esg.settings.css" media="all" rel="stylesheet" type="text/css"/>
+<link href="js/vendor/revslider/rev.settings.css" media="all" rel="stylesheet" type="text/css"/>
+<link href="css/fontello/css/fontello.css" media="all" rel="stylesheet" type="text/css"/>
+<link href="css/style.css" media="all" rel="stylesheet" type="text/css"/>
+<link href="css/core.animation.css" media="all" rel="stylesheet" type="text/css"/>
+<link href="css/shortcodes.css" media="all" rel="stylesheet" type="text/css"/>
+<link href="js/vendor/booked/booked.css" media="all" rel="stylesheet" type="text/css"/>
+<link href="css/instagram-widget.css" media="all" rel="stylesheet" type="text/css"/>
+<link href="css/skin.css" media="all" rel="stylesheet" type="text/css"/>
+<link href="css/custom-style.css" media="all" rel="stylesheet" type="text/css"/>
+<link href="css/responsive.css" media="all" rel="stylesheet" type="text/css"/>
+<link href="css/skin.responsive.css" media="all" rel="stylesheet" type="text/css"/>
+<link href="css/custom.responsive.css" media="all" rel="stylesheet" type="text/css"/>
+<link href="js/vendor/grid.layout/grid.layout.min.css" media="all" rel="stylesheet" type="text/css"/>
+<link href="css/core.messages.css" media="all" rel="stylesheet" type="text/css"/>
+<link href="js/vendor/swiper/swiper.css" media="all" rel="stylesheet" type="text/css"/>
+<link href="js/vendor/essgrid/lightbox.css" media="all" rel="stylesheet" type="text/css"/>
+<link href="css/plugins.css" media="all" rel="stylesheet" type="text/css"/>
+<link href="css/custom.css" media="all" rel="stylesheet" type="text/css"/>
+
+
+
+<style id="custom-about-why-styles">
+    /* About Spa Images Layout */
+    .about-spa-images {
+        position: relative;
+        height: 500px;
+    }
+    .about-spa-images .img-1 {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 70%;
+        height: 80%;
+        background-size: cover;
+        background-position: center;
+        border-radius: 12px;
+        box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+        z-index: 1;
+    }
+    .about-spa-images .img-2 {
+        position: absolute;
+        bottom: 0;
+        right: 0;
+        width: 60%;
+        height: 60%;
+        background-size: cover;
+        background-position: center;
+        border-radius: 12px;
+        box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+        z-index: 2;
+        border: 8px solid #fff;
+    }
+    
+    /* Why Choose Us Cards */
+    .why-us-card {
+        background: #fff;
+        padding: 40px 30px;
+        border-radius: 12px;
+        text-align: center;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+        transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .why-us-card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+    }
+    .why-us-card .icon-wrap {
+        width: 70px;
+        height: 70px;
+        background: #FAF9F6;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 25px;
+        color: #d7b56d;
+        font-size: 28px;
+        transition: all 0.4s ease;
+    }
+    .why-us-card:hover .icon-wrap {
+        background: #d7b56d;
+        color: #fff;
+    }
+    .why-us-card h4 {
+        font-family: 'Raleway', sans-serif;
+        font-weight: 600;
+        font-size: 18px;
+        color: #2C3531;
+        margin-bottom: 15px;
+    }
+    .why-us-card p {
+        color: #666;
+        line-height: 1.6;
+        font-size: 14px;
+        margin: 0;
+    }
+    
+    @media (max-width: 767px) {
+        .about-spa-content {
+            padding-left: 0 !important;
+            margin-top: 40px;
+        }
+        .about-spa-images {
+            height: 350px;
+        }
+    }
+    
+    /* Pricing Menu */
+    .pricing-menu-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        position: relative;
+    }
+    .pricing-menu-dots {
+        flex-grow: 1;
+        border-bottom: 2px dotted #ccc;
+        margin: 0 10px;
+        position: relative;
+        top: 4px;
+        z-index: -1;
+    }
+    .popular-badge {
+        background-color: #d7b56d;
+        color: white;
+        padding: 3px 10px;
+        border-radius: 12px;
+        font-size: 11px;
+        font-weight: 600;
+        text-transform: uppercase;
+        margin-left: 10px;
+        vertical-align: middle;
+    }
+    
+    /* Spa Ambience Gallery */
+    .ambience-gallery {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: repeat(2, 250px);
+        gap: 15px;
+    }
+    .gallery-item {
+        background-size: cover;
+        background-position: center;
+        border-radius: 12px;
+        position: relative;
+        overflow: hidden;
+        cursor: pointer;
+    }
+    .gallery-item.item-1 { grid-column: 1 / 3; grid-row: 1 / 3; }
+    .gallery-item.item-2 { grid-column: 3 / 5; grid-row: 1 / 2; }
+    .gallery-item.item-3 { grid-column: 3 / 4; grid-row: 2 / 3; }
+    .gallery-item.item-4 { grid-column: 4 / 5; grid-row: 2 / 3; }
+    
+    .gallery-overlay {
+        position: absolute;
+        top: 0; left: 0; right: 0; bottom: 0;
+        background: rgba(44, 53, 49, 0.7);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        opacity: 0;
+        transition: opacity 0.3s ease;
+    }
+    .gallery-item:hover .gallery-overlay {
+        opacity: 1;
+    }
+    .gallery-overlay i {
+        color: #fff;
+        font-size: 32px;
+        transform: scale(0.5);
+        transition: transform 0.3s cubic-bezier(0.165, 0.84, 0.44, 1);
+    }
+    .gallery-item:hover .gallery-overlay i {
+        transform: scale(1);
+    }
+    
+    @media (max-width: 767px) {
+        .ambience-gallery {
+            grid-template-columns: 1fr;
+            grid-template-rows: repeat(4, 250px);
+        }
+        .gallery-item.item-1, .gallery-item.item-2, .gallery-item.item-3, .gallery-item.item-4 {
+            grid-column: 1 / -1;
+            grid-row: auto;
+        }
+        .pricing-menu-dots { display: none; }
+        .pricing-menu-header {
+            flex-direction: column;
+            align-items: flex-start;
+        }
+        .pricing-menu-header h4 { padding: 0 !important; background: transparent !important; }
+    }
+    
+    /* Pricing Cards */
+    .pricing-card {
+        background: #fff;
+        border-radius: 12px;
+        padding: 40px;
+        text-align: center;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+        transition: transform 0.4s ease, box-shadow 0.4s ease;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+    }
+    .pricing-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+    }
+    .pricing-card.featured {
+        transform: scale(1.05);
+        box-shadow: 0 15px 50px rgba(0,0,0,0.08);
+        border: 2px solid #d7b56d;
+        position: relative;
+    }
+    .pricing-card.featured:hover {
+        transform: scale(1.05) translateY(-5px);
+    }
+    .card-header .badge {
+        position: absolute;
+        top: -15px; left: 50%;
+        transform: translateX(-50%);
+        background: #d7b56d;
+        color: #fff;
+        padding: 5px 15px;
+        border-radius: 20px;
+        font-size: 12px;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+    }
+    .card-header h4 { font-family: 'Raleway', sans-serif; font-size: 24px; color: #2C3531; margin-bottom: 10px; }
+    .card-header .price { font-size: 48px; font-weight: 300; color: #d7b56d; font-family: 'Raleway', sans-serif; margin-bottom: 30px; }
+    .card-header .price span { font-size: 24px; vertical-align: super; }
+    .card-header .price .period { font-size: 16px; color: #888; }
+    .card-body ul { list-style: none; padding: 0; margin: 0 0 30px 0; flex-grow: 1; text-align: left; }
+    .card-body ul li { padding: 10px 0; color: #666; border-bottom: 1px solid #f0f0f0; }
+    .card-body ul li i { color: #d7b56d; margin-right: 10px; }
+    
+    /* Booking Timeline */
+    .timeline-step { position: relative; padding: 20px; z-index: 1; text-align: center; }
+    .timeline-step .step-number {
+        width: 60px; height: 60px;
+        background: #fff;
+        border: 2px solid #d7b56d;
+        border-radius: 50%;
+        display: flex; align-items: center; justify-content: center;
+        margin: 0 auto 20px;
+        font-size: 24px; font-weight: 600; color: #d7b56d; font-family: 'Raleway', sans-serif;
+        position: relative;
+        z-index: 2;
+    }
+    .column-1_3:not(:last-child) .timeline-step::after {
+        content: ''; position: absolute;
+        top: 50px; right: -50%; width: 100%; height: 2px;
+        background: #eee; z-index: 0;
+    }
+    .timeline-step h4 { font-family: 'Raleway', sans-serif; font-size: 20px; color: #2C3531; margin-bottom: 10px; }
+    .timeline-step p { color: #666; font-size: 14px; line-height: 1.6; }
+    
+    /* FAQ Accordion */
+    .faq-item { border-bottom: 1px solid #e0e0e0; margin-bottom: 10px; }
+    .faq-question {
+        padding: 20px 0;
+        font-family: 'Raleway', sans-serif; font-size: 18px; color: #2C3531; font-weight: 600;
+        cursor: pointer; display: flex; justify-content: space-between; align-items: center;
+        transition: color 0.3s ease;
+    }
+    .faq-question:hover { color: #d7b56d; }
+    .faq-answer { padding-bottom: 20px; color: #666; font-size: 15px; line-height: 1.6; display: none; }
+    
+    /* Buttons and Pulse */
+    .pulse-btn { box-shadow: 0 0 0 0 rgba(215, 181, 109, 0.7); animation: pulse 2s infinite; }
+    @keyframes pulse {
+        0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(215, 181, 109, 0.7); }
+        70% { transform: scale(1); box-shadow: 0 0 0 20px rgba(215, 181, 109, 0); }
+        100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(215, 181, 109, 0); }
+    }
+    
+    /* Footer Custom */
+    .custom-footer h5 { color: #fff; font-family: 'Raleway', sans-serif; font-size: 18px; margin-bottom: 25px; }
+    .custom-footer ul { list-style: none; padding: 0; margin: 0; }
+    .custom-footer ul li { margin-bottom: 15px; color: #888; font-size: 14px; }
+    .custom-footer ul li a { color: #888; transition: color 0.3s ease; }
+    .custom-footer ul li a:hover { color: #d7b56d; }
+    .custom-footer .contact-info li i { margin-right: 10px; color: #d7b56d; }
+    .custom-footer .open-hours li { display: flex; justify-content: space-between; border-bottom: 1px solid #333; padding-bottom: 10px; }
+    
+    @media (max-width: 767px) {
+        .pricing-card.featured { transform: scale(1); margin: 20px 0; }
+        .pricing-card.featured:hover { transform: translateY(-5px); }
+        .column-1_3:not(:last-child) .timeline-step::after { display: none; }
+        .custom-footer .sc_column_item { margin-bottom: 40px; }
+    }
+</style>
+
+</head>
+<body class="home page body_filled article_style_stretch scheme_original preloader top_panel_above sidebar_hide sidebar_outer_hide sc_responsive">
+<div class="body_wrap">
+<div class="page_wrap">
+<div class="top_panel_fixed_wrap"></div>
+<div class="header_mobile">
+<div class="content_wrap">
+<div class="menu_button icon-menu" role="button" aria-label="Toggle Navigation" aria-expanded="false" tabindex="0"></div>
+<div class="logo">
+<a href="index.html">
+<img alt="" class="logo_main" height="75" src="images/logoCDS.png" width="auto"/>
+</a>
+</div>
+<div class="whatsapp_btn_wrap_mobile">
+<a class="whatsapp_btn_mobile" href="https://wa.me/919989689998?text=Hello%20Clouds%20Day%20Spa,%20I%20would%20like%20to%20book%20an%20appointment." target="_blank">
+<i class="fa fa-whatsapp"></i> Chat
+    </a>
+</div>
+</div>
+<div class="side_wrap">
+  <div class="close">&#10005;</div>
+  <div class="mobile_menu_header">
+    <img src="images/logoCDS.png" alt="Clouds Day Spa Logo">
+  </div>
+<div class="panel_top">
+<nav class="menu_main_nav_area">
+<ul class="menu_main_nav"><li class="menu-item current-menu-item current-menu-ancestor"><a href="index.html">Home</a></li><li class="menu-item"><a href="services.html">Services</a></li><li class="menu-item"><a href="about-us.html">About Us</a></li><li class="menu-item"><a href="contacts.html">Contact</a></li></ul>
+</nav>
+<div class="search_wrap search_style_regular search_state_fixed search_ajax">
+<div class="search_form_wrap">
+<form action="#" class="search_form" method="get" role="search">
+<button class="search_submit icon-search-1" title="Start search" type="submit"></button>
+<input class="search_field" name="s" placeholder="Search" type="text" value=""/>
+</form>
+</div>
+<div class="search_results widget_area scheme_original">
+<a class="search_results_close icon-cancel"></a>
+<div class="search_results_content"></div>
+</div>
+</div>
+</div>
+<div class="panel_middle">
+<div class="contact_field contact_phone">
+<span class="contact_icon icon-icon_phone"></span>
+<span class="contact_label contact_phone"><a href="tel:+919989689998">+91 9989689998</a></span>
+</div>
+<div class="contact_field contact_mail">
+<span class="contact_icon icon-mail"></span>
+<span class="contact_email"><a href="mailto:Cloudsdaybeautywellnessspa@gmail.com">Cloudsdaybeautywellnessspa@gmail.com</a></span>
+</div>
+<div class="top_panel_top_open_hours icon-clock">Mon - Sun: 9:30 AM � 9:30 PM</div>
+<div class="top_panel_top_user_area">
+<ul class="menu_user_nav">
+</ul>
+</div>
+</div>
+<div class="panel_bottom">
+<div class="contact_socials">
+<div class="sc_socials sc_socials_type_icons sc_socials_shape_square sc_socials_size_small">
+<div class="sc_socials_item">
+<a class="social_icons social_twitter" href="#" target="_blank">
+<span class="icon-twitter"></span>
+</a>
+</div>
+<div class="sc_socials_item">
+<a class="social_icons social_facebook" href="#" target="_blank">
+<span class="icon-facebook"></span>
+</a>
+</div>
+<div class="sc_socials_item">
+<a class="social_icons social_instagramm" href="#" target="_blank">
+<span class="icon-instagramm"></span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="mask"></div>
+</div>
+<header class="top_panel_wrap top_panel_style_4 scheme_original">
+<div class="top_panel_wrap_inner top_panel_inner_style_4 top_panel_position_above">
+<div class="top_panel_top">
+<div class="content_wrap clearfix">
+<div class="top_panel_top_contact_area">Contact Us: <a href="mailto:Cloudsdaybeautywellnessspa@gmail.com">Cloudsdaybeautywellnessspa@gmail.com</a></div>
+<div class="top_panel_top_contact_area">Call Us <a href="tel:+919989689998">+91 9989689998</a></div>
+</div>
+</div>
+<div class="top_panel_middle">
+<div class="content_wrap">
+<div class="contact_logo">
+<div class="logo">
+<a href="index.html">
+<img alt="" class="logo_main" height="75" src="images/logoCDS.png" width="auto"/>
+<img alt="" class="logo_fixed" height="75" src="images/logoCDS.png" width="auto"/>
+</a>
+</div>
+</div>
+<div class="menu_main_wrap">
+<nav class="menu_main_nav_area">
+<ul class="menu_main_nav"><li class="menu-item current-menu-item current-menu-ancestor"><a href="index.html">Home</a></li><li class="menu-item"><a href="services.html">Services</a></li><li class="menu-item"><a href="about-us.html">About Us</a></li><li class="menu-item"><a href="contacts.html">Contact</a></li></ul>
+</nav>
+<div class="whatsapp_btn_wrap">
+<a class="whatsapp_btn_desktop" href="https://wa.me/919989689998?text=Hello%20Clouds%20Day%20Spa,%20I%20would%20like%20to%20book%20an%20appointment." target="_blank">
+<i class="fa fa-whatsapp"></i> Chat on WhatsApp
+    </a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</header>
+<section class="slider_wrap slider_fullwide slider_engine_revo slider_alias_home-1">
+<div class="rev_slider_wrapper fullwidthbanner-container" id="rev_slider_1_1_wrapper">
+<div class="rev_slider fullwidthabanner" data-version="5.2.6" id="rev_slider_1_1">
+<ul>
+<li data-delay="9000" data-description="" data-easein="default" data-easeout="default" data-hideafterloop="0" data-hideslideonmobile="off" data-index="rs-1" data-masterspeed="default" data-param1="" data-param10="" data-param2="" data-param3="" data-param4="" data-param5="" data-param6="" data-param7="" data-param8="" data-param9="" data-rotate="0" data-saveperformance="off" data-slotamount="default" data-thumb="images/hero-1.jpg" data-title="Slide" data-transition="fade">
+<img alt="" class="rev-slidebg" data-bgfit="cover" data-bgposition="center center" data-bgrepeat="no-repeat" data-no-retina="" height="758" src="images/hero-1.jpg" title="1" width="1920"/>
+<div class="tp-caption tp-resizeme" data-height="none" data-hoffset="['0','0','0','1']" data-responsive_offset="on" data-start="1000" data-transform_idle="o:1;" data-transform_in="x:-50px;opacity:0;s:1200;e:Power2.easeInOut;" data-transform_out="auto:auto;s:1000;" data-voffset="['-117','-117','-117','-167']" data-whitespace="nowrap" data-width="none" data-x="['center','center','center','center']" data-y="['middle','middle','middle','middle']" id="slide-1-layer-5">
+<img alt="" data-hh="['20px','20px','20px','20px']" data-no-retina="" data-ww="['169px','169px','169px','169px']" height="20" src="images/Vector-Smart-Object-6.png" width="169"/>
+</div>
+<div class="tp-caption black tp-resizeme" data-fontsize="['68','68','68','55']" data-height="['91','91','91','none']" data-hoffset="['0','0','0','6']" data-lineheight="['90','90','90','55']" data-mask_in="x:0px;y:0px;s:inherit;e:inherit;" data-mask_out="x:0;y:0;s:inherit;e:inherit;" data-responsive_offset="on" data-splitin="none" data-splitout="none" data-start="1000" data-transform_idle="o:1;" data-transform_in="y:[-100%];z:0;rX:0deg;rY:0;rZ:0;sX:1;sY:1;skX:0;skY:0;s:2000;e:Power3.easeInOut;" data-transform_out="auto:auto;s:1000;" data-voffset="['-67','-67','-67','-123']" data-whitespace="normal" data-width="['465','465','465','466']" data-x="['center','center','center','center']" data-y="['middle','middle','middle','middle']" id="slide-1-layer-1">Visit one of our multiple </div>
+<div class="tp-caption black tp-resizeme" data-fontsize="['68','68','60','55']" data-height="none" data-hoffset="['0','0','0','-1']" data-lineheight="['68','68','60','55']" data-mask_in="x:0px;y:0px;s:inherit;e:inherit;" data-mask_out="x:0;y:0;s:inherit;e:inherit;" data-responsive_offset="on" data-splitin="none" data-splitout="none" data-start="1000" data-transform_idle="o:1;" data-transform_in="y:[-100%];z:0;rX:0deg;rY:0;rZ:0;sX:1;sY:1;skX:0;skY:0;s:2500;e:Power3.easeInOut;" data-transform_out="auto:auto;s:1000;" data-voffset="['-5','-5','-5','-37']" data-whitespace="['nowrap','nowrap','nowrap','normal']" data-width="['none','none','none','600']" data-x="['center','center','center','center']" data-y="['middle','middle','middle','middle']" id="slide-1-layer-2">beauty & wellness </div>
+<div class="tp-caption black tp-resizeme" data-fontsize="['17','17','17','20']" data-height="none" data-hoffset="['1','1','1','3']" data-lineheight="['30','30','30','25']" data-responsive_offset="on" data-splitin="none" data-splitout="none" data-start="1000" data-transform_idle="o:1;" data-transform_in="y:50px;opacity:0;s:2500;e:Power3.easeInOut;" data-transform_out="auto:auto;s:1000;" data-voffset="['63','63','63','70']" data-whitespace="['nowrap','nowrap','nowrap','normal']" data-width="['none','none','none','550']" data-x="['center','center','center','center']" data-y="['middle','middle','middle','middle']" id="slide-1-layer-3">Experience premium salon, spa, and bridal services tailored for you. </div>
+<div class="tp-caption black tp-resizeme" data-actions='[{"event":"click","action":"simplelink","target":"_blank","url":"https://wa.me/919989689998?text=Hello%20Clouds%20Day%20Spa,%20I%20would%20like%20to%20book%20an%20appointment.","delay":""}]' data-fontsize="['11','11','11','15']" data-height="none" data-hoffset="['0','0','0','1']" data-responsive_offset="on" data-splitin="none" data-splitout="none" data-start="1000" data-style_hover="c:rgba(249, 163, 146, 1.00);bg:rgba(255, 255, 255, 1.00);bc:rgba(255, 255, 255, 1.00);" data-transform_hover="o:1;rX:0;rY:0;rZ:0;z:0;s:300;e:Linear.easeNone;" data-transform_idle="o:1;" data-transform_in="y:50px;opacity:0;s:3000;e:Power3.easeInOut;" data-transform_out="auto:auto;s:1000;" data-voffset="['142','142','142','163']" data-whitespace="nowrap" data-width="none" data-x="['center','center','center','center']" data-y="['middle','middle','middle','middle']" id="slide-1-layer-4">make an appointment </div>
+</li>
+<li data-delay="9000" data-description="" data-easein="default" data-easeout="default" data-hideafterloop="0" data-hideslideonmobile="off" data-index="rs-4" data-masterspeed="default" data-param1="" data-param10="" data-param2="" data-param3="" data-param4="" data-param5="" data-param6="" data-param7="" data-param8="" data-param9="" data-rotate="0" data-saveperformance="off" data-slotamount="default" data-thumb="images/hero-2.jpg" data-title="Slide" data-transition="fade">
+<img alt="" class="rev-slidebg" data-bgfit="cover" data-bgposition="center center" data-bgrepeat="no-repeat" data-no-retina="" height="758" src="images/hero-2.jpg" title="3" width="1920"/>
+<div class="tp-caption tp-resizeme" data-height="none" data-hoffset="['0','0','0','0']" data-responsive_offset="on" data-start="1000" data-transform_idle="o:1;" data-transform_in="x:-50px;opacity:0;s:1200;e:Power2.easeInOut;" data-transform_out="auto:auto;s:1000;" data-voffset="['-117','-117','-117','-173']" data-whitespace="nowrap" data-width="none" data-x="['center','center','center','center']" data-y="['middle','middle','middle','middle']" id="slide-4-layer-5">
+<img alt="" data-hh="['20px','20px','20px','20px']" data-no-retina="" data-ww="['169px','169px','169px','169px']" height="20" src="images/Vector-Smart-Object-6.png" width="169"/>
+</div>
+<div class="tp-caption black tp-resizeme" data-fontsize="['68','68','68','55']" data-height="['91','91','91','none']" data-hoffset="['0','0','0','0']" data-lineheight="['90','90','90','55']" data-mask_in="x:0px;y:0px;s:inherit;e:inherit;" data-mask_out="x:0;y:0;s:inherit;e:inherit;" data-responsive_offset="on" data-splitin="none" data-splitout="none" data-start="1000" data-transform_idle="o:1;" data-transform_in="y:[-100%];z:0;rX:0deg;rY:0;rZ:0;sX:1;sY:1;skX:0;skY:0;s:2000;e:Power3.easeInOut;" data-transform_out="auto:auto;s:1000;" data-voffset="['-67','-67','-67','-130']" data-whitespace="normal" data-width="['465','465','465','466']" data-x="['center','center','center','center']" data-y="['middle','middle','middle','middle']" id="slide-4-layer-1">Welcome to our </div>
+<div class="tp-caption black tp-resizeme" data-fontsize="['68','68','60','55']" data-height="none" data-hoffset="['0','0','0','0']" data-lineheight="['68','68','60','55']" data-mask_in="x:0px;y:0px;s:inherit;e:inherit;" data-mask_out="x:0;y:0;s:inherit;e:inherit;" data-responsive_offset="on" data-splitin="none" data-splitout="none" data-start="1000" data-transform_idle="o:1;" data-transform_in="y:[-100%];z:0;rX:0deg;rY:0;rZ:0;sX:1;sY:1;skX:0;skY:0;s:2500;e:Power3.easeInOut;" data-transform_out="auto:auto;s:1000;" data-voffset="['-5','-5','-5','-40']" data-whitespace="['nowrap','nowrap','nowrap','normal']" data-width="['none','none','none','600']" data-x="['center','center','center','center']" data-y="['middle','middle','middle','middle']" id="slide-4-layer-2">Clouds Day Spa </div>
+<div class="tp-caption black tp-resizeme" data-fontsize="['17','17','17','20']" data-height="none" data-hoffset="['0','0','0','0']" data-lineheight="['30','30','30','25']" data-responsive_offset="on" data-splitin="none" data-splitout="none" data-start="1000" data-transform_idle="o:1;" data-transform_in="y:50px;opacity:0;s:2500;e:Power3.easeInOut;" data-transform_out="auto:auto;s:1000;" data-voffset="['61','61','61','61']" data-whitespace="['nowrap','nowrap','nowrap','normal']" data-width="['none','none','none','600']" data-x="['center','center','center','center']" data-y="['middle','middle','middle','middle']" id="slide-4-layer-3">Unwind with our holistic healing, facials, and expert styling. </div>
+<div class="tp-caption black tp-resizeme" data-actions='[{"event":"click","action":"simplelink","target":"_self","url":"services.html","delay":""}]' data-fontsize="['11','11','11','15']" data-height="none" data-hoffset="['0','0','0','0']" data-responsive_offset="on" data-splitin="none" data-splitout="none" data-start="1000" data-style_hover="c:rgba(249, 163, 146, 1.00);bg:rgba(255, 255, 255, 1.00);bc:rgba(255, 255, 255, 1.00);" data-transform_hover="o:1;rX:0;rY:0;rZ:0;z:0;s:300;e:Linear.easeNone;" data-transform_idle="o:1;" data-transform_in="y:50px;opacity:0;s:3000;e:Power3.easeInOut;" data-transform_out="auto:auto;s:1000;" data-voffset="['142','142','142','142']" data-whitespace="nowrap" data-width="none" data-x="['center','center','center','center']" data-y="['middle','middle','middle','middle']" id="slide-4-layer-4">View Services </div>
+</li>
+<li data-delay="9000" data-description="" data-easein="default" data-easeout="default" data-hideafterloop="0" data-hideslideonmobile="off" data-index="rs-3" data-masterspeed="default" data-param1="" data-param10="" data-param2="" data-param3="" data-param4="" data-param5="" data-param6="" data-param7="" data-param8="" data-param9="" data-rotate="0" data-saveperformance="off" data-slotamount="default" data-thumb="images/hero-3.jpg" data-title="Slide" data-transition="fade">
+<img alt="" class="rev-slidebg" data-bgfit="cover" data-bgposition="center center" data-bgrepeat="no-repeat" data-no-retina="" height="758" src="images/hero-3.jpg" title="2" width="1920"/>
+<div class="tp-caption tp-resizeme" data-height="none" data-hoffset="['0','0','0','0']" data-responsive_offset="on" data-start="1000" data-transform_idle="o:1;" data-transform_in="x:-50px;opacity:0;s:1200;e:Power2.easeInOut;" data-transform_out="auto:auto;s:1000;" data-voffset="['-158','-158','-158','-118']" data-whitespace="nowrap" data-width="none" data-x="['center','center','center','center']" data-y="['middle','middle','middle','middle']" id="slide-3-layer-5">
+<img alt="" data-hh="['20px','20px','20px','20px']" data-no-retina="" data-ww="['169px','169px','169px','169px']" height="20" src="images/Vector-Smart-Object-6.png" width="169"/>
+</div>
+<div class="tp-caption black tp-resizeme" data-fontsize="['68','68','68','55']" data-height="['91','91','91','none']" data-hoffset="['0','0','0','0']" data-lineheight="['90','90','90','55']" data-mask_in="x:0px;y:0px;s:inherit;e:inherit;" data-mask_out="x:0;y:0;s:inherit;e:inherit;" data-responsive_offset="on" data-splitin="none" data-splitout="none" data-start="1000" data-transform_idle="o:1;" data-transform_in="y:[-100%];z:0;rX:0deg;rY:0;rZ:0;sX:1;sY:1;skX:0;skY:0;s:2000;e:Power3.easeInOut;" data-transform_out="auto:auto;s:1000;" data-voffset="['-107','-107','-107','-79']" data-whitespace="normal" data-width="['465','465','465','466']" data-x="['center','center','center','center']" data-y="['middle','middle','middle','middle']" id="slide-3-layer-1">Ultimate Grooming </div>
+<div class="tp-caption black tp-resizeme" data-fontsize="['68','68','60','55']" data-height="none" data-hoffset="['0','0','0','0']" data-lineheight="['68','68','60','55']" data-mask_in="x:0px;y:0px;s:inherit;e:inherit;" data-mask_out="x:0;y:0;s:inherit;e:inherit;" data-responsive_offset="on" data-splitin="none" data-splitout="none" data-start="1000" data-transform_idle="o:1;" data-transform_in="y:[-100%];z:0;rX:0deg;rY:0;rZ:0;sX:1;sY:1;skX:0;skY:0;s:2500;e:Power3.easeInOut;" data-transform_out="auto:auto;s:1000;" data-voffset="['-45','-45','-45','-24']" data-whitespace="nowrap" data-width="none" data-x="['center','center','center','center']" data-y="['middle','middle','middle','middle']" id="slide-3-layer-2">& Relaxation </div>
+<div class="tp-caption black tp-resizeme" data-fontsize="['17','17','17','20']" data-height="none" data-hoffset="['0','0','0','0']" data-lineheight="['30','30','30','25']" data-responsive_offset="on" data-splitin="none" data-splitout="none" data-start="1000" data-transform_idle="o:1;" data-transform_in="y:50px;opacity:0;s:2500;e:Power3.easeInOut;" data-transform_out="auto:auto;s:1000;" data-voffset="['23','23','23','43']" data-whitespace="nowrap" data-width="none" data-x="['center','center','center','center']" data-y="['middle','middle','middle','middle']" id="slide-3-layer-3">From precision haircuts to rejuvenating therapeutic massages. </div>
+<div class="tp-caption black tp-resizeme" data-actions='[{"event":"click","action":"simplelink","target":"_self","url":"services.html","delay":""}]' data-fontsize="['11','11','11','15']" data-height="none" data-hoffset="['0','0','0','0']" data-responsive_offset="on" data-splitin="none" data-splitout="none" data-start="1000" data-style_hover="c:rgba(249, 163, 146, 1.00);bg:rgba(255, 255, 255, 1.00);bc:rgba(255, 255, 255, 1.00);" data-transform_hover="o:1;rX:0;rY:0;rZ:0;z:0;s:300;e:Linear.easeNone;" data-transform_idle="o:1;" data-transform_in="y:50px;opacity:0;s:3000;e:Power3.easeInOut;" data-transform_out="auto:auto;s:1000;" data-voffset="['102','102','102','127']" data-whitespace="nowrap" data-width="none" data-x="['center','center','center','center']" data-y="['middle','middle','middle','middle']" id="slide-3-layer-4">Book Now </div>
+</li>
+</ul>
+<div class="tp-bannertimer tp-bottom"></div>
+</div>
+</div>
+</section>
+<div class="page_content_wrap page_paddings_no">
+<div class="content_wrap">
+<div class="content">
+<article class="post_item post_item_single page">
+<section class="post_content">
+<div class="sc_row row sc_custom_1459259915855" data-sc-full-width="true" data-sc-full-width-init="false">
+<div class="column sc_column_container sc_col-sm-12">
+<div class="sc_column-inner">
+<div class="wrapper">
+<div class="sc_empty_space em_height_8">
+<span class="sc_empty_space_inner"></span>
+</div>
+<div class="sc_services_wrap" id="sc_services_809_wrap">
+<div class="sc_services sc_services_style_services-1 sc_services_type_images cu_fullwidth" id="sc_services_809">
+<h6 class="sc_services_subtitle sc_item_subtitle">Welcome to our</h6>
+<h2 class="sc_services_title sc_item_title">premium wellness center</h2>
+<div class="sc_services_descr sc_item_descr">
+                                                        Experience the ultimate state of relaxation and rejuvenation <br/>
+                                                        in a tranquil environment designed for your complete well-being.
+                                                    </div>
+<div class="sc_columns columns_wrap">
+<div class="column-1_3 column_padding_bottom">
+<div class="sc_services_item" id="sc_services_809_1">
+<div class="sc_services_item_featured post_featured">
+<div class="post_thumb" data-image="images/hero-1.jpg" data-title="Holistic Healing">
+<a class="hover_icon hover_icon_link" href="single-post.html">
+<img alt="" src="images/hero-1.jpg"/>
+</a>
+</div>
+</div>
+<div class="sc_services_item_content">
+<div class="sc_services_item_category">
+<a href="services.html" rel="tag">Mind & Body</a>
+</div>
+<h4 class="sc_services_item_title">
+<a href="single-post.html">Holistic Healing</a>
+</h4>
+
+</div>
+</div>
+</div>
+<div class="column-1_3 column_padding_bottom">
+<div class="sc_services_item" id="sc_services_809_2">
+<div class="sc_services_item_featured post_featured">
+<div class="post_thumb" data-image="images/hero-2.jpg" data-title="Expert Therapists">
+  <a class="hover_icon hover_icon_link" href="single-post.html">
+  <img alt="" src="images/hero-2.jpg"/>
+</a>
+</div>
+</div>
+<div class="sc_services_item_content">
+<div class="sc_services_item_category">
+<a href="services.html" rel="tag">Professional Care</a>
+</div>
+<h4 class="sc_services_item_title">
+<a href="single-post.html">Expert Therapists</a>
+</h4>
+
+</div>
+</div>
+</div>
+<div class="column-1_3 column_padding_bottom">
+<div class="sc_services_item" id="sc_services_809_3">
+<div class="sc_services_item_featured post_featured">
+<div class="post_thumb" data-image="images/hero-3.jpg" data-title="Natural Products">
+  <a class="hover_icon hover_icon_link" href="single-post.html">
+  <img alt="" src="images/hero-3.jpg"/>
+</a>
+</div>
+</div>
+<div class="sc_services_item_content">
+<div class="sc_services_item_category">
+<a href="services.html" rel="tag">Pure Ingredients</a>
+</div>
+<h4 class="sc_services_item_title">
+<a href="single-post.html">Natural Products</a>
+</h4>
+
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="sc_empty_space em_height_6">
+<span class="sc_empty_space_inner"></span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="sc_row-full-width"></div>
+<div class="sc_row row" style="background-color: #FAF9F6; padding: 100px 0;">
+    <div class="column sc_column_container sc_col-sm-12">
+        <div class="sc_column-inner">
+            <div class="wrapper">
+                <h6 class="sc_item_subtitle" style="text-align: center; color: #d7b56d; letter-spacing: 2px; text-transform: uppercase;">Our Offerings</h6>
+                <h2 class="sc_item_title" style="text-align: center; font-family: 'Raleway', sans-serif; font-size: 36px; margin-bottom: 60px; color: #2C3531; font-weight: 300;">Signature Spa Services</h2>
+                
+                <div class="columns_wrap sc_columns columns_nofluid sc_services_grid">
+                    <!-- Service 1 -->
+                    <div class="column-1_3 column_padding_bottom">
+                        <div class="spa-service-card">
+                            <div class="spa-service-image" style="background-image: url('https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=600&q=80');">
+                                
+                            </div>
+                            <div class="spa-service-content">
+                                <h4>Men's Grooming</h4>
+                                <p>Precision haircuts, beard styling, coloring, and revitalizing hair treatments tailored for men.</p>
+                                <div class="spa-service-meta">
+                                    <span><i class="icon-clock"></i> 60 / 90 min</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Service 2 -->
+                    <div class="column-1_3 column_padding_bottom">
+                        <div class="spa-service-card">
+                            <div class="spa-service-image" style="background-image: url('https://images.unsplash.com/photo-1600334129128-685c5582fd35?auto=format&fit=crop&w=600&q=80');">
+                                
+                            </div>
+                            <div class="spa-service-content">
+                                <h4>Women's Hair & Styling</h4>
+                                <p>Creative cuts, vibrant coloring, keratin treatments, and luxurious spa therapies for beautiful hair.</p>
+                                <div class="spa-service-meta">
+                                    <span><i class="icon-clock"></i> 60 / 90 min</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Service 3 -->
+                    <div class="column-1_3 column_padding_bottom">
+                        <div class="spa-service-card">
+                            <div class="spa-service-image" style="background-image: url('https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=600&q=80');">
+                                
+                            </div>
+                            <div class="spa-service-content">
+                                <h4>Premium Facials</h4>
+                                <p>From basic fruit facials to advanced anti-aging and diamond treatments for a radiant glow.</p>
+                                <div class="spa-service-meta">
+                                    <span><i class="icon-clock"></i> 60 min</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Service 4 -->
+                    <div class="column-1_3 column_padding_bottom">
+                        <div class="spa-service-card">
+                            <div class="spa-service-image" style="background-image: url('https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=600&q=80');">
+                                
+                            </div>
+                            <div class="spa-service-content">
+                                <h4>Beauty & Waxing</h4>
+                                <p>Complete beauty essentials, pain-free waxing options, and relaxing manicures & pedicures.</p>
+                                <div class="spa-service-meta">
+                                    <span><i class="icon-clock"></i> 90 min</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Service 5 -->
+                    <div class="column-1_3 column_padding_bottom">
+                        <div class="spa-service-card">
+                            <div class="spa-service-image" style="background-image: url('https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=600&q=80');">
+                                
+                            </div>
+                            <div class="spa-service-content">
+                                <h4>Body & Spa Therapies</h4>
+                                <p>Holistic healing, deep tissue massage, and our signature Zen Bloom Jacuzzi experience.</p>
+                                <div class="spa-service-meta">
+                                    <span><i class="icon-clock"></i> 60 min</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Service 6 -->
+                    <div class="column-1_3 column_padding_bottom">
+                        <div class="spa-service-card">
+                            <div class="spa-service-image" style="background-image: url('https://images.unsplash.com/photo-1519824145371-296894a0daa9?auto=format&fit=crop&w=600&q=80');">
+                                
+                            </div>
+                            <div class="spa-service-content">
+                                <h4>Professional Makeup</h4>
+                                <p>Flawless bridal, reception, and party makeup to ensure you look stunning for any occasion.</p>
+                                <div class="spa-service-meta">
+                                    <span><i class="icon-clock"></i> 45 min</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</div>
+<div class="sc_row-full-width"></div>
+<!-- ABOUT THE SPA SECTION -->
+<div class="sc_row row" style="background-color: #fff; padding: 100px 0;">
+    <div class="column sc_column_container sc_col-sm-12">
+        <div class="sc_column-inner">
+            <div class="wrapper">
+                <div class="columns_wrap sc_columns columns_nofluid">
+                    <!-- Left: Images -->
+                    <div class="column-1_2 sc_column_item">
+                        <div class="about-spa-images">
+                            <div class="img-1" style="background-image: url('https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=800&q=80');"></div>
+                            <div class="img-2" style="background-image: url('https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?auto=format&fit=crop&w=600&q=80');"></div>
+                        </div>
+                    </div>
+                    <!-- Right: Content -->
+                    <div class="column-1_2 sc_column_item">
+                        <div class="about-spa-content" style="padding-left: 40px; padding-top: 20px;">
+                            <h6 class="sc_item_subtitle" style="color: #d7b56d; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 10px;">Our Story</h6>
+                            <h2 class="sc_item_title" style="font-family: 'Raleway', sans-serif; font-size: 38px; color: #2C3531; font-weight: 300; margin-bottom: 30px; line-height: 1.2;">Clouds Day Beauty<br>Wellness & Spa</h2>
+                            <p class="about-dropcap" style="color: #666; line-height: 1.8; font-size: 15px; margin-bottom: 25px;">
+                                <span style="float: left; font-size: 50px; line-height: 50px; color: #d7b56d; font-family: 'Raleway', sans-serif; margin-right: 15px; margin-top: 5px;">L</span>ocated in the heart of Ameerpet, Hyderabad, Clouds Day Beauty Wellness & Spa is your premier destination for complete rejuvenation and grooming. We offer a comprehensive range of premium salon and spa services for both men and women, designed to enhance your natural beauty and provide deep relaxation.
+                            </p>
+                            <p style="color: #666; line-height: 1.8; font-size: 15px; margin-bottom: 35px;">
+                                From advanced facials and precision haircuts to our signature Zen Bloom Jacuzzi massage, our certified experts ensure every treatment is a bespoke journey tailored just for you.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- WHY CHOOSE US SECTION -->
+<div class="sc_row row" style="background-color: #F4F7F4; padding: 100px 0;">
+    <div class="column sc_column_container sc_col-sm-12">
+        <div class="sc_column-inner">
+            <div class="wrapper">
+                <h6 class="sc_item_subtitle" style="text-align: center; color: #d7b56d; letter-spacing: 2px; text-transform: uppercase;">The Premium Experience</h6>
+                <h2 class="sc_item_title" style="text-align: center; font-family: 'Raleway', sans-serif; font-size: 36px; margin-bottom: 60px; color: #2C3531; font-weight: 300;">Why Choose Us</h2>
+                
+                <div class="columns_wrap sc_columns columns_nofluid">
+                    <!-- Benefit 1 -->
+                    <div class="column-1_4 sc_column_item">
+                        <div class="why-us-card">
+                            <div class="icon-wrap"><img src="images/1.png" alt="Mandala" style="max-width: 120px; display: block; margin: 0 auto 20px auto;"></div>
+                            <h4>Organic Products</h4>
+                            <p>We use only 100% natural, Ayurvedic oils and premium organic skincare lines.</p>
+                        </div>
+                    </div>
+                    <!-- Benefit 2 -->
+                    <div class="column-1_4 sc_column_item">
+                        <div class="why-us-card">
+                            <div class="icon-wrap"><img src="images/2.png" alt="Mandala" style="max-width: 120px; display: block; margin: 0 auto 20px auto;"></div>
+                            <h4>Expert Stylists & Therapists</h4>
+                            <p>Our team consists of highly trained, certified salon and holistic wellness experts.</p>
+                        </div>
+                    </div>
+                    <!-- Benefit 3 -->
+                    <div class="column-1_4 sc_column_item">
+                        <div class="why-us-card">
+                            <div class="icon-wrap"><img src="images/3.png" alt="Mandala" style="max-width: 120px; display: block; margin: 0 auto 20px auto;"></div>
+                            <h4>Luxurious Ambience</h4>
+                            <p>Immerse yourself in a serene space designed for peace and complete wellness.</p>
+                        </div>
+                    </div>
+                    <!-- Benefit 4 -->
+                    <div class="column-1_4 sc_column_item">
+                        <div class="why-us-card">
+                            <div class="icon-wrap"><img src="images/4.png" alt="Mandala" style="max-width: 120px; display: block; margin: 0 auto 20px auto;"></div>
+                            <h4>Bespoke Packages</h4>
+                            <p>We craft tailored salon, spa, and beauty packages to match your specific needs.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- SPA AMBIENCE GALLERY SECTION -->
+<div class="sc_row row" style="background-color: #fff; padding: 100px 0;">
+    <div class="column sc_column_container sc_col-sm-12">
+        <div class="sc_column-inner">
+            <div class="wrapper">
+                <h6 class="sc_item_subtitle" style="text-align: center; color: #d7b56d; letter-spacing: 2px; text-transform: uppercase;">Our Sanctuary</h6>
+                <h2 class="sc_item_title" style="text-align: center; font-family: 'Raleway', sans-serif; font-size: 36px; margin-bottom: 60px; color: #2C3531; font-weight: 300;">Spa Ambience</h2>
+                
+                <div class="ambience-gallery">
+                    <div class="gallery-item item-1" style="background-image: url('https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=800&q=80');">
+                        <div class="gallery-overlay"><i class="icon-search-1"></i></div>
+                    </div>
+                    <div class="gallery-item item-2" style="background-image: url('https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?auto=format&fit=crop&w=800&q=80');">
+                        <div class="gallery-overlay"><i class="icon-search-1"></i></div>
+                    </div>
+                    <div class="gallery-item item-3" style="background-image: url('https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=600&q=80');">
+                        <div class="gallery-overlay"><i class="icon-search-1"></i></div>
+                    </div>
+                    <div class="gallery-item item-4" style="background-image: url('https://images.unsplash.com/photo-1519823551278-64ac92734fb1?auto=format&fit=crop&w=600&q=80');">
+                        <div class="gallery-overlay"><i class="icon-search-1"></i></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- PRICING PACKAGES SECTION -->
+<div class="sc_row row" style="background-color: #FAF9F6; padding: 100px 0;">
+    <div class="column sc_column_container sc_col-sm-12">
+        <div class="sc_column-inner">
+            <div class="wrapper">
+                <h6 class="sc_item_subtitle" style="text-align: center; color: #d7b56d; letter-spacing: 2px; text-transform: uppercase;">Affordable Luxury</h6>
+                <h2 class="sc_item_title" style="text-align: center; font-family: 'Raleway', sans-serif; font-size: 36px; margin-bottom: 60px; color: #2C3531; font-weight: 300;">Wellness Packages</h2>
+                
+                <div class="columns_wrap sc_columns columns_nofluid">
+                    <div class="column-1_3">
+                        <div class="pricing-card">
+                            <div class="card-header">
+                                <h4>Essential Package</h4>
+                                <div class="price"><span>₹</span>1,499<span class="period">/ session</span></div>
+                            </div>
+                            <div class="card-body">
+                                <ul>
+                                    <li><i class="icon-check"></i> Standard Haircut & Styling</li>
+                                    <li><i class="icon-check"></i> Refreshing Head Massage</li>
+                                    <li><i class="icon-check"></i> Herbal Face D-Tan Pack</li>
+                                    <li><i class="icon-check"></i> Rejuvenating Hair Wash</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="column-1_3">
+                        <div class="pricing-card featured">
+                            <div class="card-header">
+                                <div class="badge">Most Popular</div>
+                                <h4>Zen Bloom Special</h4>
+                                <div class="price"><span>₹</span>2,999<span class="period">/ session</span></div>
+                            </div>
+                            <div class="card-body">
+                                <ul>
+                                    <li><i class="icon-check"></i> Signature Jacuzzi Massage</li>
+                                    <li><i class="icon-check"></i> Premium Organic Facial</li>
+                                    <li><i class="icon-check"></i> Hair Spa & Conditioning</li>
+                                    <li><i class="icon-check"></i> Mani-Pedi Essentials</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="column-1_3">
+                        <div class="pricing-card">
+                            <div class="card-header">
+                                <h4>Royal Pampering</h4>
+                                <div class="price"><span>₹</span>4,999<span class="period">/ session</span></div>
+                            </div>
+                            <div class="card-body">
+                                <ul>
+                                    <li><i class="icon-check"></i> Balinese Deep Tissue Therapy</li>
+                                    <li><i class="icon-check"></i> Advanced Whitening Facial</li>
+                                    <li><i class="icon-check"></i> Premium Keratin Hair Ritual</li>
+                                    <li><i class="icon-check"></i> Deluxe Foot Relaxation Spa</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- BOOKING STEPS SECTION -->
+<div class="sc_row row" style="background-color: #fff; padding: 100px 0;">
+    <div class="column sc_column_container sc_col-sm-12">
+        <div class="sc_column-inner">
+            <div class="wrapper">
+                <h6 class="sc_item_subtitle" style="text-align: center; color: #d7b56d; letter-spacing: 2px; text-transform: uppercase;">Easy Booking</h6>
+                <h2 class="sc_item_title" style="text-align: center; font-family: 'Raleway', sans-serif; font-size: 36px; margin-bottom: 60px; color: #2C3531; font-weight: 300;">How It Works</h2>
+                
+                <div class="columns_wrap sc_columns columns_nofluid">
+                    <div class="column-1_3">
+                        <div class="timeline-step">
+                            <div class="step-number">1</div>
+                            <h4>Select Service</h4>
+                            <p>Browse our extensive menu of spa, salon, and beauty packages.</p>
+                        </div>
+                    </div>
+                    <div class="column-1_3">
+                        <div class="timeline-step">
+                            <div class="step-number">2</div>
+                            <h4>Book Time</h4>
+                            <p>Choose your preferred date and therapist via phone or WhatsApp.</p>
+                        </div>
+                    </div>
+                    <div class="column-1_3">
+                        <div class="timeline-step">
+                            <div class="step-number">3</div>
+                            <h4>Relax & Enjoy</h4>
+                            <p>Arrive at our serene center and let our experts pamper you.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="sc_row row" style="background-color: #F4F7F4; padding: 100px 0;">
+    <div class="column sc_column_container sc_col-sm-12">
+        <div class="sc_column-inner">
+            <div class="wrapper">
+<h2 class="sc_item_title" style="text-align: center; font-family: 'Raleway', sans-serif; font-size: 36px; margin-bottom: 60px; color: #2C3531; font-weight: 300;">Frequently Asked Questions</h2>
+                
+                <div class="faq-accordion">
+                    <div class="faq-item">
+                        <div class="faq-question">What should I wear during my massage? <i class="icon-plus"></i></div>
+                        <div class="faq-answer">Please undress to your level of comfort. Our therapists are professionally trained in proper draping techniques to ensure your privacy and comfort at all times.</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">When should I arrive for my appointment? <i class="icon-plus"></i></div>
+                        <div class="faq-answer">We recommend arriving 15 minutes prior to your scheduled appointment time to complete any necessary paperwork, change, and begin relaxing in our lounge.</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">Can I specify gender for my therapist? <i class="icon-plus"></i></div>
+                        <div class="faq-answer">Yes, you may request a male or female therapist during the booking process. We will do our best to accommodate your preference based on availability.</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">What is your cancellation policy? <i class="icon-plus"></i></div>
+                        <div class="faq-answer">We kindly ask for a 24-hour notice if you need to cancel or reschedule your appointment to avoid a 50% cancellation fee.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- FINAL CONVERSION CTA -->
+<div class="sc_row row" style="background-color: #2C3531; padding: 120px 0; background-image: url('https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1920&q=80'); background-blend-mode: overlay; background-size: cover; background-position: center; background-attachment: fixed;">
+    <div class="column sc_column_container sc_col-sm-12">
+        <div class="sc_column-inner">
+            <div class="wrapper" style="text-align: center;">
+                <h2 style="font-family: 'Raleway', sans-serif; font-size: 48px; color: #fff; font-weight: 300; margin-bottom: 20px;">Ready to begin your wellness journey?</h2>
+                <p style="color: #FAF9F6; font-size: 18px; margin-bottom: 40px;">Book your serene escape today.</p>
+                <a href="https://wa.me/919989689998?text=Hello%20Clouds%20Day%20Spa,%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" class="sc_button sc_button_style_filled pulse-btn" style="background-color: #d7b56d; color: #fff; border-radius: 30px; padding: 18px 50px; font-size: 16px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px;">Book Your Appointment</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- REDESIGNED PREMIUM FOOTER -->
+<div class="sc_row row premium-footer">
+    <div class="column sc_column_container sc_col-sm-12">
+        <div class="sc_column-inner">
+            <div class="wrapper">
+                <div class="premium-footer-grid">
+                    <!-- Brand & Trust -->
+                    <div class="footer-col-brand">
+                        <img src="images/logoCDS.png" alt="Clouds Day Spa" class="footer-logo">
+                        <p class="footer-bio">Elevate your senses. Our luxury spa in Ameerpet is carefully designed to help you achieve the perfect mind-body harmony.</p>
+                        <div class="social-icon-group">
+                            <a href="#" class="social-icon" aria-label="Facebook"><i class="icon-facebook"></i></a>
+                            <a href="#" class="social-icon" aria-label="Instagram"><i class="icon-instagramm"></i></a>
+                            <a href="https://wa.me/919989689998?text=Hello" target="_blank" class="social-icon" aria-label="WhatsApp"><i class="fa fa-whatsapp"></i></a>
+                        </div>
+                    </div>
+                    
+                    <!-- Quick Links & CTA -->
+                    <div class="footer-col-links">
+                        <h5>Quick Links</h5>
+                        <ul>
+                            <li><a href="about-us.html">Our Story</a></li>
+                            <li><a href="services.html">Spa Services</a></li>
+                            <li><a href="contacts.html">Contact Us</a></li>
+                            <li class="footer-cta"><a href="https://wa.me/919989689998?text=Hello%20Clouds%20Day%20Spa,%20I%20would%20like%20to%20book%20an%20appointment." target="_blank">Book Appointment <i class="fa fa-long-arrow-right"></i></a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Contact & Visit -->
+                    <div class="footer-col-contact">
+                        <h5>Visit Us</h5>
+                        <ul class="contact-info">
+                            <li>
+                                <i class="icon-location"></i> 
+                                <span>Ameer estates B Block 113, flat No beside ICICI bank metro pillar no 1038 Srinivasa Nagar, Ameerpet, Hyderabad, Telangana 500038</span>
+                            </li>
+                            <li>
+                                <i class="icon-phone"></i> 
+                                <a href="tel:+919989689998">+91 9989689998</a>
+                            </li>
+                            <li>
+                                <i class="icon-mail-empty"></i> 
+                                <a href="mailto:Cloudsdaybeautywellnessspa@gmail.com">Cloudsdaybeautywellnessspa@gmail.com</a>
+                            </li>
+                        </ul>
+                        <div class="footer-hours">
+                            <i class="icon-clock-empty"></i> <span>Mon - Sun: 9:30 AM – 9:30 PM</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="footer-bottom-bar">
+                    <p>&copy; 2026 Clouds Day Beauty Wellness & Spa. All Rights Reserved.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</section>
+</article>
+
+<script src="js/vendor/jquery/jquery.js" type="text/javascript"></script>
+<script src="js/vendor/jquery/jquery-migrate.min.js" type="text/javascript"></script>
+<script src="js/vendor/essgrid/lightbox.js" type="text/javascript"></script>
+<script src="js/vendor/essgrid/jquery.themepunch.tools.min.js" type="text/javascript"></script>
+<script src="js/vendor/essgrid/jquery.themepunch.essential.min.js" type="text/javascript"></script>
+<script src="js/vendor/revslider/jquery.themepunch.revolution.min.js" type="text/javascript"></script>
+<script src="js/vendor/revslider/extensions/revolution.extension.slideanims.min.js" type="text/javascript"></script>
+<script src="js/vendor/revslider/extensions/revolution.extension.actions.min.js" type="text/javascript"></script>
+<script src="js/vendor/revslider/extensions/revolution.extension.layeranimation.min.js" type="text/javascript"></script>
+<script src="js/vendor/revslider/extensions/revolution.extension.navigation.min.js" type="text/javascript"></script>
+<script src="js/vendor/modernizr.min.js" type="text/javascript"></script>
+<script src="js/custom/custom.js" type="text/javascript"></script>
+<script src="js/vendor/superfish.js" type="text/javascript"></script>
+<script src="js/vendor/jquery.slidemenu.js" type="text/javascript"></script>
+<script src="js/custom/core.utils.js" type="text/javascript"></script>
+<script src="js/custom/core.init.js" type="text/javascript"></script>
+<script src="js/custom/theme.init.js" type="text/javascript"></script>
+<script src="js/vendor/social-share.js" type="text/javascript"></script>
+<script src="js/custom/theme.shortcodes.js" type="text/javascript"></script>
+<script src="js/custom/core.messages.js" type="text/javascript"></script>
+<script src="js/vendor/grid.layout/grid.layout.min.js" type="text/javascript"></script>
+<script src="js/vendor/swiper/swiper.js" type="text/javascript"></script>
+<script src="js/vendor/isotope/isotope.min.js" type="text/javascript"></script>
+<script type="text/javascript">
+    jQuery(document).ready(function($) {
+        $('.faq-question').on('click', function() {
+            var answer = $(this).next('.faq-answer');
+            var icon = $(this).find('i');
+            
+            if (answer.is(':visible')) {
+                answer.slideUp();
+                icon.removeClass('icon-minus').addClass('icon-plus');
+            } else {
+                $('.faq-answer').slideUp();
+                $('.faq-question i').removeClass('icon-minus').addClass('icon-plus');
+                
+                answer.slideDown();
+                icon.removeClass('icon-plus').addClass('icon-minus');
+            }
+        });
+    });
+</script>
+</body>
+</html>
